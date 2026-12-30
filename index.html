@@ -144,15 +144,11 @@
         <div class="player-box">
             <h2 class="section-title">🎧 Музыка для игры на LackyGrief</h2>
             <div class="track-item" onclick="playTrack(0, this)">
-                <div><div class="track-title">Night Grief Phonk</div><div class="track-author">LackyGrief Radio • Энергичный бит</div></div>
+                <div><div class="track-title">Софты</div><div class="track-author">ilander</div></div>
                 <div class="play-icon">▶</div>
             </div>
             <div class="track-item" onclick="playTrack(1, this)">
-                <div><div class="track-title">Chill PvP Synth</div><div class="track-author">LackyGrief Radio • Атмосферный синт</div></div>
-                <div class="play-icon">▶</div>
-            </div>
-            <div class="track-item" onclick="playTrack(2, this)">
-                <div><div class="track-title">Winter Spawn Lo-Fi</div><div class="track-author">LackyGrief Radio • Зимний вайб</div></div>
+                <div><div class="track-title">Germany</div><div class="track-author">ilander</div></div>
                 <div class="play-icon">▶</div>
             </div>
             <div class="controls">
@@ -224,9 +220,8 @@
     }
     fetchOnline();
     const tracks = [
-        'https://soundhelix.com',
-        'https://soundhelix.com',
-        'https://soundhelix.com'
+        encodeURI('ilander - Софты (1).mp3'),
+        encodeURI('ilander - Germany (1).m4a')
     ];
     const audio = document.getElementById('audio-player');
     audio.volume = 0.5;
