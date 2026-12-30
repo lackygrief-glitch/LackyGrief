@@ -160,31 +160,186 @@
     </section>
 
     <section id="tab-rules" class="tab-section">
-        <h2 class="section-title">📜 Основные правила сервера LackyGrief</h2>
-        <div class="rule-block">
-            <h3>1. Общие положения</h3>
-            <ul class="rule-list">
-                <li>1.1. Незнание правил не освобождает от ответственности.</li>
-                <li>1.2. Запрещена продажа или передача игровых аккаунтов, привилегий и валюты за реальные деньги.</li>
-                <li>1.3. Администрация не несёт ответственности за потерянные вещи в результате гриферства.</li>
-            </ul>
+  <h2 class="section-title">Правила проекта и общие правила</h2>
+
+  <style>
+    .rules-accordion {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .rule-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+    .rule-card:hover {
+      border-color: rgba(255, 165, 0, 0.4);
+      background: rgba(255, 255, 255, 0.06);
+    }
+    .rule-header {
+      padding: 18px 22px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+    .rule-title-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .rule-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    .rule-date {
+      font-size: 13px;
+      color: #9ca3af;
+    }
+    .rule-arrow {
+      font-size: 18px;
+      color: #f59e0b;
+      transition: transform 0.25s ease;
+    }
+    .rule-card.active .rule-arrow {
+      transform: rotate(180deg);
+    }
+    .rule-body {
+      display: none;
+      padding: 15px 22px 20px 22px;
+      color: #d1d5db;
+      font-size: 15px;
+      line-height: 1.6;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .rule-card.active .rule-body {
+      display: block;
+    }
+    .rule-body ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .rule-body li {
+      margin-bottom: 8px;
+    }
+    .rule-body a {
+      color: #f59e0b;
+      text-decoration: none;
+    }
+    .rule-body a:hover {
+      text-decoration: underline;
+    }
+  </style>
+
+  <div class="rules-accordion">
+
+    <!-- 1. Контакты и официальные ссылки -->
+    <div class="rule-card" onclick="this.classList.toggle('active')">
+      <div class="rule-header">
+        <div class="rule-title-group">
+          <span class="rule-title">Контакты и официальные ссылки</span>
+          <span class="rule-date">Обновлено: 30.12.2026</span>
         </div>
-        <div class="rule-block">
-            <h3>2. Игровой процесс и читы</h3>
-            <ul class="rule-list">
-                <li>2.1. Строго запрещено использование любых читов, кликеров, X-Ray и стороннего ПО.</li>
-                <li>2.2. Запрещено использование багов сервера и дюпов — о недоработках сообщайте в ВК.</li>
-            </ul>
+        <span class="rule-arrow">▼</span>
+      </div>
+      <div class="rule-body" onclick="event.stopPropagation()">
+        <ul>
+          <li><strong>IP сервера:</strong> analyzing-entire.fun.ply.gg</li>
+          <li><strong>Магазин автодоната:</strong> <a href="https://monelly.io" target="_blank">monelly.io</a></li>
+          <li><strong>Официальный ВК (заявки и жалобы):</strong> <a href="https://vk.ru" target="_blank">Перейти в ВК</a></li>
+          <li><strong>Telegram-канал:</strong> <a href="https://t.me" target="_blank">t.me/lacytimeezz</a></li>
+          <li><strong>Discord-сервер:</strong> <a href="https://discord.gg" target="_blank">discord.gg/KTm6K2jD8</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 2. Правила проекта LackyGrief (Гриф) -->
+    <div class="rule-card" onclick="this.classList.toggle('active')">
+      <div class="rule-header">
+        <div class="rule-title-group">
+          <span class="rule-title">Правила проекта LackyGrief (Гриф)</span>
+          <span class="rule-date">Обновлено: 30.12.2026</span>
         </div>
-        <div class="rule-block">
-            <h3>3. Правила чата</h3>
-            <ul class="rule-list">
-                <li>3.1. Запрещён спам, флуд, капс и реклама сторонних проектов.</li>
-                <li>3.2. Запрещено оскорбление родных и разжигание розни.</li>
-            </ul>
+        <span class="rule-arrow">▼</span>
+      </div>
+      <div class="rule-body" onclick="event.stopPropagation()">
+        <ul>
+          <li><strong>1.1.</strong> Незнание правил не освобождает от ответственности.</li>
+          <li><strong>1.2.</strong> Запрещена продажа или передача игровых аккаунтов, привилегий и валюты за реальные деньги.</li>
+          <li><strong>1.3.</strong> Администрация не несёт ответственности за потерянные вещи в результате гриферства.</li>
+          <li><strong>2.1.</strong> Строго запрещено использование любых читов, кликеров, X-Ray и стороннего ПО.</li>
+          <li><strong>2.2.</strong> Запрещено использование багов сервера и дюпов — о недоработках сообщайте в ВК.</li>
+          <li><strong>3.1.</strong> Запрещён спам, флуд, капс и реклама стороннихпроектов.</li>
+          <li><strong>3.2.</strong> Запрещено оскорбление родных и разжигание розни.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 3. Правила режима «Анархия» -->
+    <div class="rule-card" onclick="this.classList.toggle('active')">
+      <div class="rule-header">
+        <div class="rule-title-group">
+          <span class="rule-title">Правила режима «Анархия»</span>
+          <span class="rule-date">Обновлено: 30.12.2026</span>
         </div>
-    </section>
-</main>
+        <span class="rule-arrow">▼</span>
+      </div>
+      <div class="rule-body" onclick="event.stopPropagation()">
+        <ul>
+          <li><strong>1.1.</strong> На режиме разрешены гриферство, рейды баз, обман игроков на ресурсы и PvP без ограничений.</li>
+          <li><strong>1.2.</strong> Строго запрещено использование читов, автокликеров, модификаций (Baritone, Freecam и т.п.) и макросов.</li>
+          <li><strong>1.3.</strong> Запрещено намеренное создание лаг-машин и краш сервера.</li>
+          <li><strong>1.4.</strong> В чате действуют общие правила проекта: запрещена реклама сторонних ресурсов, продажа за реал и оскорбление родных.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 4. Проверка через AnyDesk -->
+    <div class="rule-card" onclick="this.classList.toggle('active')">
+      <div class="rule-header">
+        <div class="rule-title-group">
+          <span class="rule-title">Проверка через AnyDesk</span>
+          <span class="rule-date">Обновлено: 30.12.2026</span>
+        </div>
+        <span class="rule-arrow">▼</span>
+      </div>
+      <div class="rule-body" onclick="event.stopPropagation()">
+        <ul>
+          <li><strong>1.</strong> При вызове на проверку у игрока есть <strong>5 минут</strong>, чтобы скачать AnyDesk и отправить код подключения модератору.</li>
+          <li><strong>2.</strong> Выход с сервера, игнорирование модератора, очистка корзины/папок или отказ от проверки приравниваются к признанию в использовании читов (бан).</li>
+          <li><strong>3.</strong> Модератор имеет право проверять папки игры, загрузки, историю браузера и запускать программы для поиска следов ПО.</li>
+          <li><strong>4.</strong> Модератор не имеет права заходить в личные переписки, банковские приложения и удалять личные файлы игрока.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 5. Программы для проверки (ссылки) -->
+    <div class="rule-card" onclick="this.classList.toggle('active')">
+      <div class="rule-header">
+        <div class="rule-title-group">
+          <span class="rule-title">Программы для проверки (ссылки)</span>
+          <span class="rule-date">Обновлено: 30.12.2026</span>
+        </div>
+        <span class="rule-arrow">▼</span>
+      </div>
+      <div class="rule-body" onclick="event.stopPropagation()">
+        <ul>
+          <li><strong>AnyDesk</strong> — программа для удалённого доступа: <a href="https://anydesk.com" target="_blank">Скачать с официального сайта</a></li>
+          <li><strong>Everything</strong> — быстрый поиск файлов по всему ПК: <a href="https://voidtools.com" target="_blank">Скачать с официального сайта</a></li>
+          <li><strong>Process Hacker 2</strong> — проверка запущенных процессов и инъекций в игру: <a href="https://sourceforge.io" target="_blank">Скачать</a></li>
+          <li><strong>ShellBag Analyzer</strong> — просмотр недавно удалённых папок: <a href="https://privazer.com" target="_blank">Скачать</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
 <footer>
     <div class="footer-content">
         <div>© 2026–2027 <b>LackyGrief</b>. Все права защищены.</div>
